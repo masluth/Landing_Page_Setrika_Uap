@@ -2,8 +2,9 @@
 
 # 🧺 Landing Page Setrika Uap
 
-<img width="100%" alt="banner" src="![Uploading image.png…]()
-" />
+<img width="1366" height="633" alt="Screenshot 2026-04-28 223834" src="https://github.com/user-attachments/assets/d8ff8e21-aec6-4242-a1bb-29e8b3fae07b" />
+
+
 
 </div>
 
@@ -48,16 +49,8 @@ Website ini berfungsi sebagai **digital storefront 24/7**, sehingga bisnis tetap
 
 ---
 
-## 🧾 Tech Notes (opsional)
-
-- Node.js / AI Studio Template  
-- GitHub Pages Deployment  
-- (Tambahkan kalau ada framework lain)
-
----
-
 <div align="center">
 
-⭐ Built for UMKM digital transformation
+⭐ Build for UMKM digital transformation
 
 </div>
