@@ -1,20 +1,63 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+
+# 🧺 Landing Page Setrika Uap
+
+<img width="100%" alt="banner" src="![Uploading image.png…]()
+" />
+
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+## 📌 Project Overview
+Website ini merupakan landing page untuk UMKM **Setrika Uap** yang dirancang untuk menghadirkan kehadiran digital yang modern, informatif, dan mudah diakses oleh pelanggan.
 
-View your app in AI Studio: https://ai.studio/apps/3da3745e-bbb0-46af-9a4a-eeb8e8468ad4
+---
 
-## Run Locally
+## 🎯 Purpose (Tujuan)
+Project ini dibuat untuk:
 
-**Prerequisites:**  Node.js
+- Meningkatkan visibilitas UMKM di ranah digital  
+- Menyediakan informasi layanan secara cepat dan terstruktur  
+- Mempermudah komunikasi antara pelanggan dan pemilik usaha  
+- Membangun citra bisnis yang lebih profesional dan terpercaya  
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## ⚙️ Key Features
+
+- 🧺 Informasi layanan setrika uap  
+- 💡 Highlight keunggulan layanan  
+- 📞 Akses kontak dan pemesanan cepat  
+- 📱 Desain responsif untuk mobile & desktop  
+- ⚡ Tampilan ringan dan user-friendly  
+
+---
+
+## 🧠 Value Delivered
+
+- Membantu UMKM masuk ke dunia digital  
+- Meningkatkan potensi customer engagement  
+- Mempermudah pelanggan mengakses layanan tanpa datang langsung  
+- Menciptakan kesan profesional untuk bisnis lokal  
+
+---
+
+## 🌐 Outcome
+Website ini berfungsi sebagai **digital storefront 24/7**, sehingga bisnis tetap bisa diakses kapan saja oleh pelanggan.
+
+---
+
+## 🧾 Tech Notes (opsional)
+
+- Node.js / AI Studio Template  
+- GitHub Pages Deployment  
+- (Tambahkan kalau ada framework lain)
+
+---
+
+<div align="center">
+
+⭐ Built for UMKM digital transformation
+
+</div>
