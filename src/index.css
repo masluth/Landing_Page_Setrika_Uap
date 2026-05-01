@@ -3,8 +3,8 @@
 
 @theme {
   --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
-  
-  --color-secondary: oklch(0.7 0.25 280); /* Vibrant blue/purple */
+
+  --color-secondary: oklch(0.7 0.25 280);
   --color-secondary-container: rgba(59, 130, 246, 0.1);
   --color-on-secondary-container: #60a5fa;
   --color-surface-container: rgba(255, 255, 255, 0.03);
@@ -15,19 +15,39 @@
 @layer base {
   body {
     @apply font-sans bg-[#020617] text-[#f8fafc] antialiased;
+    overflow-x: hidden;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  section {
+    @apply px-4 sm:px-6;
+  }
+
+  img, svg {
+    max-width: 100%;
+    height: auto;
   }
 }
 
 @layer components {
   .mesh-bg {
     @apply fixed inset-0 z-0 pointer-events-none overflow-hidden;
-    background: 
+    background:
       radial-gradient(circle at 20% 20%, rgba(59, 130, 246, 0.15) 0%, transparent 50%),
       radial-gradient(circle at 80% 80%, rgba(139, 92, 246, 0.15) 0%, transparent 50%);
   }
 
   .glass-card {
     @apply backdrop-blur-xl bg-white/[0.03] border border-white/[0.08] shadow-[0_8px_32px_0_rgba(0,0,0,0.37)];
+  }
+
+  @media (max-width: 768px) {
+    .glass-card {
+      backdrop-filter: blur(10px);
+    }
   }
 
   .glass-header {

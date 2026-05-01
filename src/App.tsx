@@ -320,7 +320,7 @@ const App: React.FC = () => {
                 </div>
               </ScrollReveal>
             ))}
-          </div>
+            </div>
           </div>
         </section>
 
